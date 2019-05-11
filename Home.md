@@ -1,4 +1,4 @@
 ### Welcome to the Bughouse wiki!
 
-In setup
-Link to other page: [this](https://github.com/BluemlJ/Bughouse/wiki/New-page)
+Important pages:
+[Collection of important Links](https://github.com/BluemlJ/Bughouse/wiki/Links)
