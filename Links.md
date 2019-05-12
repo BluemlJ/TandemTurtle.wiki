@@ -19,7 +19,7 @@ __Implementations from other people__
   * [Minimal, Simple](https://gist.github.com/qpwo/c538c6f73727e254fdc7fab81024f6e1)
   * [With Alpha Zero](https://github.com/suragnair/alpha-zero-general/blob/master/MCTS.py)
   * [For Tic Tac Toe](https://github.com/int8/monte-carlo-tree-search)
-
+* [Sunfish Simple Python Chess AI](https://github.com/thomasahle/sunfish)
 ## Guides, etc.
 * [Alpha Go Zero Cheat sheet](https://medium.com/applied-data-science/alphago-zero-explained-in-one-diagram-365f5abf67e0)
 * [MCTS Beginners Guide](https://int8.io/monte-carlo-tree-search-beginners-guide/)
